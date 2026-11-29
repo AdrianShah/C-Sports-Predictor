@@ -727,6 +727,10 @@
     "name": "CONMEBOL-UEFA Women's Cup of Champions",
     "slug": "global.w.finalissima"
   },
+  "21211": {
+    "name": "FIFA Women's World Cup Qualifying - Playoff Tournament",
+    "slug": "fifa.wwcq.ply"
+  },
   "21231": {
     "name": "Saudi Pro League",
     "slug": "ksa.1"
