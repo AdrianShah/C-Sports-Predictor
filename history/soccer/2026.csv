@@ -23657,3 +23657,93 @@ date,season,league,home,away,home_score,away_score,neutral,espn_id
 2026-11-30T02:00:00Z,2026,hon.1,CA Independiente Siguatepeque,Platense,2,2,0,401926704
 2026-11-30T02:00:00Z,2026,club.friendly,Montedio Yamagata,Vegalta Sendai,0,3,0,401937450
 2026-11-30T03:00:00Z,2026,mex.1,Cruz Azul,León,2,2,0,401932000
+2026-11-30T10:30:00Z,2026,ind.2,Sreenidi Deccan FC,Gokulam Kerala FC,2,1,0,401930683
+2026-11-30T12:30:00Z,2026,fifa.world.u17,Italy U17,Tajikistan U17,3,0,0,401937003
+2026-11-30T12:30:00Z,2026,fifa.world.u17,Croatia U17,Uruguay U17,2,2,0,401937028
+2026-11-30T13:00:00Z,2026,ind.2,Nagaland United SC,Dempo Sports Club,3,1,0,401930682
+2026-11-30T13:00:00Z,2026,fifa.world.u17,Brazil U17,Mozambique U17,5,0,0,401937027
+2026-11-30T13:30:00Z,2026,fifa.world.u17,Belgium U17,Saudi Arabia U17,2,0,0,401937001
+2026-11-30T14:00:00Z,2026,ind.1,NorthEast United FC,Punjab FC,3,0,0,401925402
+2026-11-30T14:30:00Z,2026,fifa.world.u17,Republic of Ireland U17,Ivory Coast U17,0,0,0,401937002
+2026-11-30T15:00:00Z,2026,fifa.world.u17,Mexico U17,Argentina U17,1,4,0,401937026
+2026-11-30T15:30:00Z,2026,fifa.world.u17,Spain U17,Uzbekistan U17,4,1,0,401937000
+2026-11-30T15:30:00Z,2026,fifa.world.u17,Chile U17,Morocco U17,1,4,0,401937025
+2026-11-30T16:00:00Z,2026,tur.1,Goztepe,Trabzonspor,0,1,0,401888239
+2026-11-30T16:30:00Z,2026,rus.1,Fakel Voronezh,Spartak Moscow,0,0,0,401879792
+2026-11-30T17:30:00Z,2026,ita.1,Lecce,Atalanta,1,2,0,401875095
+2026-11-30T18:00:00Z,2026,nor.1,Lillestrom,Hamarkameratene,2,0,0,401843496
+2026-11-30T18:00:00Z,2026,den.1,Odense Boldklub,FC Nordsjælland,2,1,0,401874578
+2026-11-30T18:00:00Z,2026,tur.1,Besiktas,Galatasaray,1,1,0,401888237
+2026-11-30T19:30:00Z,2026,esp.2,Real Oviedo,RC Celta Fortuna,2,2,0,401883303
+2026-11-30T19:30:00Z,2026,ita.2,Catanzaro,US Avellino,2,1,0,401899526
+2026-11-30T19:45:00Z,2026,ita.1,Cagliari,AC Milan,0,1,0,401875019
+2026-11-30T20:00:00Z,2026,esp.1,Espanyol,Getafe,0,0,0,401882792
+2026-11-30T20:15:00Z,2026,por.1,Benfica,FC Famalicao,4,0,0,401885386
+2026-11-30T20:15:00Z,2026,por.1,Casa Pia,Braga,1,1,0,401885391
+2026-11-30T20:30:00Z,2026,ecu.1,Mushuc Runa,Técnico Universitario,1,3,0,401921362
+2026-12-01T10:00:00Z,2026,afc.champions,Pohang Steelers,Shanghai Port FC,2,1,0,401912583
+2026-12-01T10:00:00Z,2026,afc.champions,Kashiwa Reysol,Cong An Ha Noi,5,0,0,401912594
+2026-12-01T10:00:00Z,2026,afc.champions,Vissel Kobe,Newcastle Jets,1,0,0,401912595
+2026-12-01T10:30:00Z,2026,ind.2,Real Kashmir,Samaleswari SC,1,2,0,401930681
+2026-12-01T12:15:00Z,2026,afc.champions,Buriram United,Kyoto Sanga,1,0,0,401912581
+2026-12-01T12:15:00Z,2026,afc.champions,Johor Darul Ta'zim,Daejeon Hana Citizen FC,3,1,0,401912582
+2026-12-01T12:15:00Z,2026,afc.champions,Beijing Guoan,Ratchaburi FC,0,1,0,401912593
+2026-12-01T12:30:00Z,2026,fifa.world.u17,Australia U17,Senegal U17,0,2,0,401936999
+2026-12-01T12:30:00Z,2026,fifa.world.u17,Mali U17,Dominican Republic U17,4,1,0,401937024
+2026-12-01T13:00:00Z,2026,fifa.world.u17,South Korea U17,Japan U17,0,3,0,401937023
+2026-12-01T13:30:00Z,2026,fifa.world.u17,Serbia U17,China U17,4,2,0,401937022
+2026-12-01T14:30:00Z,2026,fifa.world.u17,Greece U17,Ecuador U17,1,1,0,401937021
+2026-12-01T15:00:00Z,2026,fifa.world.u17,Egypt U17,Colombia U17,1,2,0,401937020
+2026-12-01T15:30:00Z,2026,fifa.world.u17,Venezuela U17,Algeria U17,2,0,0,401937018
+2026-12-01T15:30:00Z,2026,fifa.world.u17,France U17,Uganda U17,1,0,0,401937019
+2026-12-01T17:00:00Z,2026,ger.dfb_pokal,Holstein Kiel,FC Cologne,5,2,0,401932919
+2026-12-01T17:00:00Z,2026,ger.dfb_pokal,VfB Stuttgart,Dynamo Dresden,2,1,0,401932937
+2026-12-01T17:45:00Z,2026,ned.cup,RKC Waalwijk,SC Cambuur,1,2,0,401932564
+2026-12-01T18:00:00Z,2026,esp.copa_del_rey,Reus FC Reddis,Racing Santander,3,1,0,401936401
+2026-12-01T18:00:00Z,2026,esp.copa_del_rey,Antequera CF,Levante,2,0,0,401936411
+2026-12-01T18:30:00Z,2026,esp.copa_del_rey,Huesca,Girona,2,3,0,401936417
+2026-12-01T19:00:00Z,2026,eng.3,Leyton Orient,Peterborough United,2,1,0,401880712
+2026-12-01T19:00:00Z,2026,caf.confed,CR Belouizdad,Douanes,6,0,0,401912490
+2026-12-01T19:00:00Z,2026,bol.1,Real Oruro,ABB,1,5,0,401930045
+2026-12-01T19:00:00Z,2026,ned.cup,AFC,Purmersteijn,2,2,0,401932560
+2026-12-01T19:00:00Z,2026,ned.cup,NAC Breda,SC Genemuiden,5,1,0,401932565
+2026-12-01T19:00:00Z,2026,ned.cup,Willem II,Excelsior,1,1,0,401932628
+2026-12-01T19:00:00Z,2026,ned.cup,Almere City,VVSB,3,0,0,401932629
+2026-12-01T19:00:00Z,2026,esp.copa_del_rey,Ponferradina,FC Andorra,1,2,0,401936422
+2026-12-01T19:00:00Z,2026,esp.copa_del_rey,Albacete,Las Palmas,2,1,0,401936424
+2026-12-01T19:45:00Z,2026,sco.2,Dunfermline Athletic,Arbroath,1,0,0,401878525
+2026-12-01T19:45:00Z,2026,eng.3,Plymouth Argyle,Bromley,2,2,0,401880708
+2026-12-01T19:45:00Z,2026,eng.3,Oxford United,Sheffield Wednesday,2,1,0,401880709
+2026-12-01T19:45:00Z,2026,eng.3,Notts County,AFC Wimbledon,1,1,0,401880710
+2026-12-01T19:45:00Z,2026,eng.3,Mansfield Town,Stockport County,0,2,0,401880711
+2026-12-01T19:45:00Z,2026,eng.3,Huddersfield Town,Stevenage,1,0,0,401880713
+2026-12-01T19:45:00Z,2026,eng.3,Cambridge United,Leicester City,3,0,0,401880714
+2026-12-01T19:45:00Z,2026,eng.3,Burton Albion,Wigan Athletic,1,1,0,401880715
+2026-12-01T19:45:00Z,2026,eng.3,Bradford City,Milton Keynes Dons,1,1,0,401880716
+2026-12-01T19:45:00Z,2026,eng.3,Blackpool,Luton Town,0,2,0,401880717
+2026-12-01T19:45:00Z,2026,eng.3,Barnsley,Wycombe Wanderers,2,2,0,401880718
+2026-12-01T19:45:00Z,2026,eng.4,York City,Shrewsbury Town,4,1,0,401881229
+2026-12-01T19:45:00Z,2026,eng.4,Oldham Athletic,Bristol Rovers,0,0,0,401881231
+2026-12-01T19:45:00Z,2026,eng.4,Northampton Town,Fleetwood Town,0,1,0,401881232
+2026-12-01T19:45:00Z,2026,eng.4,Newport County,Walsall,2,2,0,401881233
+2026-12-01T19:45:00Z,2026,eng.4,Grimsby Town,Colchester United,2,1,0,401881234
+2026-12-01T19:45:00Z,2026,eng.4,Gillingham,Swindon Town,1,0,0,401881235
+2026-12-01T19:45:00Z,2026,eng.4,Crawley Town,Port Vale,0,3,0,401881236
+2026-12-01T19:45:00Z,2026,eng.4,Chesterfield,Exeter City,1,0,0,401881237
+2026-12-01T19:45:00Z,2026,eng.4,Cheltenham Town,Rochdale,1,2,0,401881238
+2026-12-01T19:45:00Z,2026,eng.4,Barnet,Rotherham United,3,0,0,401881239
+2026-12-01T19:45:00Z,2026,eng.4,Accrington Stanley,Crewe Alexandra,0,2,0,401881240
+2026-12-01T19:45:00Z,2026,ger.dfb_pokal,Borussia Mönchengladbach,SV Darmstadt 98,1,2,0,401932915
+2026-12-01T19:45:00Z,2026,ger.dfb_pokal,Bayern Munich,Hertha Berlin,6,1,0,401932935
+2026-12-01T20:00:00Z,2026,eng.1,Coventry City,Ipswich Town,2,0,0,401879221
+2026-12-01T20:00:00Z,2026,eng.3,Reading,Doncaster Rovers,1,2,0,401880707
+2026-12-01T20:00:00Z,2026,ita.coppa_italia,Internazionale,Genoa,1,0,0,401912257
+2026-12-01T20:00:00Z,2026,ned.cup,Go Ahead Eagles,TOP Oss,3,0,0,401932566
+2026-12-01T20:00:00Z,2026,esp.copa_del_rey,Gimnástica Torrelavega,Alavés,0,2,0,401936397
+2026-12-01T20:00:00Z,2026,esp.copa_del_rey,Numancia,Athletic Club,0,2,0,401936399
+2026-12-01T20:00:00Z,2026,esp.copa_del_rey,CE Europa,Rayo Vallecano,4,4,0,401936400
+2026-12-01T20:00:00Z,2026,esp.copa_del_rey,CD Extremadura,Real Betis,1,3,0,401936406
+2026-12-01T20:00:00Z,2026,esp.copa_del_rey,FC Cartagena,Elche,4,3,0,401936408
+2026-12-01T21:15:00Z,2026,bol.1,Real Tomayapo,Guabirá,0,0,0,401930034
+2026-12-01T23:20:00Z,2026,col.1,Atlético Bucaramanga,Deportivo Cali,4,1,0,401936053
+2026-12-02T00:30:00Z,2026,bol.1,Real Potosí,Universitario de Vinto,0,1,0,401930044
