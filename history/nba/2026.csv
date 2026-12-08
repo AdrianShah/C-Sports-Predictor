@@ -1169,3 +1169,7 @@ date,season,league,home,away,home_score,away_score,neutral,espn_id
 2026-12-07T00:00:00Z,2027,nba,Minnesota Timberwolves,LA Clippers,105,104,0,401937100
 2026-12-07T00:00:00Z,2027,nba,Oklahoma City Thunder,Los Angeles Lakers,113,117,0,401937101
 2026-12-07T02:00:00Z,2027,nba,Denver Nuggets,Sacramento Kings,115,102,0,401937102
+2026-12-08T00:00:00Z,2027,nba,Indiana Pacers,Miami Heat,138,110,0,401937103
+2026-12-08T00:30:00Z,2027,nba,Toronto Raptors,Charlotte Hornets,117,111,0,401937104
+2026-12-08T01:00:00Z,2027,nba,Chicago Bulls,Brooklyn Nets,91,118,0,401937105
+2026-12-08T01:00:00Z,2027,nba,New Orleans Pelicans,Golden State Warriors,119,120,0,401937106
