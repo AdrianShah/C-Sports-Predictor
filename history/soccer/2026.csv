@@ -24279,3 +24279,53 @@ date,season,league,home,away,home_score,away_score,neutral,espn_id
 2026-12-10T00:30:00Z,2026,col.1,Atlético Nacional,Once Caldas,2,2,0,401937813
 2026-12-10T01:30:00Z,2026,hon.1,Real España,Club Deportivo Olimpia,3,4,0,401937464
 2026-12-10T02:00:00Z,2026,crc.1,Alajuelense,Saprissa,1,0,0,401915251
+2026-12-10T11:30:00Z,2026,ind.1,Kerala Blasters FC,Sporting Club Delhi,1,1,0,401925393
+2026-12-10T12:30:00Z,2026,ksa.1,Abha,Al Riyadh,0,0,0,401900862
+2026-12-10T13:00:00Z,2026,fifa.world.u17,Spain U17,Senegal U17,0,0,0,401937009
+2026-12-10T14:00:00Z,2026,ind.1,Chennaiyin FC,Churchill Brothers,4,0,0,401925392
+2026-12-10T14:45:00Z,2026,ksa.1,Al Faisaly,Al Khaleej,3,1,0,401900439
+2026-12-10T15:00:00Z,2026,fifa.world.u17,France U17,Italy U17,0,3,0,401937034
+2026-12-10T15:30:00Z,2026,uefa.europa.conf,Kairat Almaty,Universitatea Craiova,0,3,0,401915737
+2026-12-10T17:30:00Z,2026,ksa.1,Al Diriyah,Al Fayha,1,1,0,401900856
+2026-12-10T17:45:00Z,2026,uefa.europa,NK Celje,Olympiacos,1,1,0,401915487
+2026-12-10T17:45:00Z,2026,uefa.europa,AZ Alkmaar,SK Sturm Graz,1,0,0,401915494
+2026-12-10T17:45:00Z,2026,uefa.europa,Marseille,Celta Vigo,1,1,0,401915495
+2026-12-10T17:45:00Z,2026,uefa.europa,Jagiellonia Bialystok,Crystal Palace,2,2,0,401915496
+2026-12-10T17:45:00Z,2026,uefa.europa,Stade Rennais,Dinamo Zagreb,2,1,0,401915497
+2026-12-10T17:45:00Z,2026,uefa.europa,Omonia Nicosia,Celtic,2,3,0,401915498
+2026-12-10T17:45:00Z,2026,uefa.europa,Hapoel Be'er,Juventus,1,5,0,401915499
+2026-12-10T17:45:00Z,2026,uefa.europa,Ararat-Armenia,NEC Nijmegen,2,3,0,401915500
+2026-12-10T17:45:00Z,2026,uefa.europa,Anderlecht,TSG Hoffenheim,1,4,0,401915511
+2026-12-10T17:45:00Z,2026,uefa.europa.conf,SC Freiburg,Panathinaikos,2,1,0,401915733
+2026-12-10T17:45:00Z,2026,uefa.europa.conf,Riga FC,Atalanta,1,6,0,401915734
+2026-12-10T17:45:00Z,2026,uefa.europa.conf,KuPS Kuopio,CSKA Sofia,0,1,0,401915735
+2026-12-10T17:45:00Z,2026,uefa.europa.conf,Getafe,Inter D'Escaldes,4,1,0,401915736
+2026-12-10T17:45:00Z,2026,uefa.europa.conf,Trabzonspor,Jablonec,2,0,0,401915796
+2026-12-10T17:45:00Z,2026,uefa.europa.conf,SK Brann,Braga,1,0,0,401915797
+2026-12-10T17:45:00Z,2026,uefa.europa.conf,Lincoln Red Imps,FC Midtjylland,0,4,0,401915798
+2026-12-10T17:45:00Z,2026,uefa.europa.conf,Iberia 1999,Red Star Belgrade,0,1,0,401915799
+2026-12-10T17:45:00Z,2026,uefa.europa.conf,F.C. København,FC Lugano,1,1,0,401915800
+2026-12-10T20:00:00Z,2026,eng.3,Leicester City,Sheffield Wednesday,2,0,0,401880702
+2026-12-10T20:00:00Z,2026,uefa.europa,Lyon,Union St.-Gilloise,2,2,0,401915485
+2026-12-10T20:00:00Z,2026,uefa.europa,Lech Poznan,Ferencvaros,2,1,0,401915486
+2026-12-10T20:00:00Z,2026,uefa.europa,AFC Bournemouth,Viktoria Plzen,2,3,0,401915488
+2026-12-10T20:00:00Z,2026,uefa.europa,RB Salzburg,Sparta Prague,1,0,0,401915489
+2026-12-10T20:00:00Z,2026,uefa.europa,Real Sociedad,Torreense,3,2,0,401915490
+2026-12-10T20:00:00Z,2026,uefa.europa,Benfica,OFI Crete,6,1,0,401915491
+2026-12-10T20:00:00Z,2026,uefa.europa,Bayer Leverkusen,Besiktas,4,0,0,401915492
+2026-12-10T20:00:00Z,2026,uefa.europa,AC Milan,Sunderland,3,0,0,401915493
+2026-12-10T20:00:00Z,2026,uefa.europa,Levski Sofia,Lillestrom,3,3,0,401915510
+2026-12-10T20:00:00Z,2026,uefa.europa.conf,Mjällby AIF,Pafos,0,1,0,401915628
+2026-12-10T20:00:00Z,2026,uefa.europa.conf,Egnatia,Kauno Zalgiris,3,1,0,401915629
+2026-12-10T20:00:00Z,2026,uefa.europa.conf,Sint-Truidense,Ajax Amsterdam,2,0,0,401915630
+2026-12-10T20:00:00Z,2026,uefa.europa.conf,Brighton & Hove Albion,AS Monaco,2,2,0,401915732
+2026-12-10T20:00:00Z,2026,uefa.europa.conf,Hajduk Split,FC Nordsjælland,0,4,0,401915792
+2026-12-10T20:00:00Z,2026,uefa.europa.conf,Heart of Midlothian,Borac Banja Luka,1,0,0,401915793
+2026-12-10T20:00:00Z,2026,uefa.europa.conf,FC Thun,KAA Gent,2,3,0,401915794
+2026-12-10T20:00:00Z,2026,uefa.europa.conf,AGF,FC Twente,1,0,0,401915795
+2026-12-10T21:00:00Z,2026,chi.copa_chi,Universidad de Chile,Coquimbo Unido,3,0,0,401936513
+2026-12-10T21:00:00Z,2026,chi.copa_chi,Colo Colo,O'Higgins,3,0,0,401936533
+2026-12-10T21:00:00Z,2026,gua.1,Xelajú MC,Antigua GFC,3,0,0,401938818
+2026-12-11T01:30:00Z,2026,hon.1,FC Motagua,Club Deportivo Marathón,3,2,0,401937463
+2026-12-11T02:00:00Z,2026,crc.1,Sporting San José,Cartaginés,0,0,0,401915249
+2026-12-11T02:00:00Z,2026,mex.1,Cruz Azul,Guadalajara,2,1,0,401938871
