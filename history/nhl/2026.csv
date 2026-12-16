@@ -1298,3 +1298,7 @@ date,season,league,home,away,home_score,away_score,neutral,espn_id
 2026-12-14T00:00:00Z,2027,nhl,Toronto Maple Leafs,Anaheim Ducks,3,4,0,401892924
 2026-12-14T01:00:00Z,2027,nhl,St. Louis Blues,Tampa Bay Lightning,2,7,0,401892925
 2026-12-14T19:00:00Z,2027,nhl,Ottawa Senators,Buffalo Sabres,3,4,0,401892926
+2026-12-15T00:00:00Z,2027,nhl,Philadelphia Flyers,Florida Panthers,4,3,0,401892927
+2026-12-15T00:30:00Z,2027,nhl,Montreal Canadiens,Edmonton Oilers,4,1,0,401892928
+2026-12-15T02:00:00Z,2027,nhl,Colorado Avalanche,Utah Mammoth,2,3,0,401892929
+2026-12-15T03:00:00Z,2027,nhl,San Jose Sharks,Vancouver Canucks,5,2,0,401892930
