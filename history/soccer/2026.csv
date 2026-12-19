@@ -24687,3 +24687,50 @@ date,season,league,home,away,home_score,away_score,neutral,espn_id
 2026-12-17T20:00:00Z,2026,esp.copa_del_rey,Real Ávila,Real Madrid,1,3,0,401938083
 2026-12-17T20:45:00Z,2026,por.taca.portugal,Benfica,Tondela,3,1,0,401931837
 2026-12-17T21:00:00Z,2026,gua.1,Xelajú MC,Municipal,2,1,0,401942454
+2026-12-18T08:40:00Z,2026,aus.1,Sydney FC,Perth Glory FC,2,1,0,401892122
+2026-12-18T12:00:00Z,2026,club.friendly,ABC,Retró,1,1,0,401939315
+2026-12-18T13:00:00Z,2026,ksa.1,Al Khaleej,Al Diriyah,1,5,0,401900849
+2026-12-18T14:45:00Z,2026,ksa.1,Al Taawoun,Al Faisaly,2,0,0,401900846
+2026-12-18T16:00:00Z,2026,caf.champions,Pyramids FC,Al Hilal Omdurman,1,1,0,401932134
+2026-12-18T16:00:00Z,2026,club.friendly,Guingamp,Caen,1,1,0,401945252
+2026-12-18T17:00:00Z,2026,tur.1,Kasimpasa,Fenerbahce,0,0,0,401888219
+2026-12-18T17:00:00Z,2026,tur.1,Amed SFK,Goztepe,3,0,0,401888363
+2026-12-18T17:00:00Z,2026,fra.coupe_de_france,Nimes,AS Cannes,1,1,0,401937562
+2026-12-18T17:00:00Z,2026,fra.coupe_de_france,Nice,Toulouse,3,1,0,401937565
+2026-12-18T17:00:00Z,2026,fra.coupe_de_france,Stade de Reims,Rouen,2,2,0,401937597
+2026-12-18T17:30:00Z,2026,ita.1,Frosinone,Lazio,2,6,0,401875016
+2026-12-18T17:30:00Z,2026,ger.2,Energie Cottbus,Holstein Kiel,1,0,0,401885012
+2026-12-18T17:30:00Z,2026,ger.2,1. FC Nürnberg,VfL Osnabruck,2,2,0,401885015
+2026-12-18T18:30:00Z,2026,club.friendly,Caxias do Sul,Camboriu,2,3,0,401939268
+2026-12-18T19:00:00Z,2026,ned.2,Helmond Sport,Jong AZ,1,0,0,401875478
+2026-12-18T19:00:00Z,2026,ned.2,FC Dordrecht,FC Den Bosch,2,2,0,401875479
+2026-12-18T19:00:00Z,2026,ned.2,De Graafschap,Heracles Almelo,0,3,0,401875480
+2026-12-18T19:00:00Z,2026,ned.1,Telstar,Willem II,2,0,0,401875503
+2026-12-18T19:00:00Z,2026,ned.2,FC Volendam,FC Emmen,1,1,0,401876073
+2026-12-18T19:00:00Z,2026,ned.2,MVV Maastricht,TOP Oss,1,6,0,401876074
+2026-12-18T19:00:00Z,2026,ned.2,NAC Breda,Roda JC Kerkrade,2,0,0,401876075
+2026-12-18T19:00:00Z,2026,ned.2,RKC Waalwijk,Jong Ajax,6,1,0,401876076
+2026-12-18T19:00:00Z,2026,ned.2,Jong PSV,FC Eindhoven,1,2,0,401876078
+2026-12-18T19:00:00Z,2026,caf.confed,CR Belouizdad,AS Maniema Union,2,0,0,401932111
+2026-12-18T19:00:00Z,2026,caf.champions,Esperance Sportive de Tunis,Petro de Luanda,4,3,0,401932154
+2026-12-18T19:00:00Z,2026,esp.copa_de_la_reina,Deportivo,Athletic Club,2,1,0,401936728
+2026-12-18T19:00:00Z,2026,club.friendly,Ypiranga,Concordia,1,0,0,401945359
+2026-12-18T19:30:00Z,2026,sco.2,Queen's Park,Raith Rovers,1,1,0,401878503
+2026-12-18T19:30:00Z,2026,ger.1,Bayern Munich,Werder Bremen,2,0,0,401884700
+2026-12-18T19:30:00Z,2026,ita.2,Hellas Verona,Cremonese,2,2,0,401899484
+2026-12-18T19:30:00Z,2026,esp.copa_de_la_reina,FC Badalona,Sevilla,1,1,0,401936917
+2026-12-18T19:45:00Z,2026,ita.1,Lecce,Internazionale,1,5,0,401874996
+2026-12-18T19:45:00Z,2026,bel.1,Antwerp,OH Leuven,1,0,0,401878914
+2026-12-18T19:45:00Z,2026,eng.3,Cambridge United,Stevenage,1,0,0,401880057
+2026-12-18T19:45:00Z,2026,eng.5,AFC Fylde,Southend United,2,1,0,401889146
+2026-12-18T19:45:00Z,2026,fra.coupe_de_france,Bayonne,Angers,3,0,0,401937569
+2026-12-18T19:45:00Z,2026,fra.coupe_de_france,Clermont Foot,Red Star FC 93,6,1,0,401937571
+2026-12-18T19:45:00Z,2026,fra.coupe_de_france,Stade Bordelais,Lorient,1,5,0,401937579
+2026-12-18T19:45:00Z,2026,fra.coupe_de_france,Oberlauterbach,Strasbourg,0,8,0,401937581
+2026-12-18T19:45:00Z,2026,fra.coupe_de_france,Versailles 78,Nantes,3,0,0,401937593
+2026-12-18T20:00:00Z,2026,eng.2,West Bromwich Albion,Sheffield United,2,0,0,401880078
+2026-12-18T20:00:00Z,2026,fra.coupe_de_france,Pontarlier,Saint-Étienne,1,2,0,401937563
+2026-12-19T02:00:00Z,2026,usa.1,Vancouver Whitecaps,New England Revolution,1,0,0,401938809
+2026-12-19T04:00:00Z,2026,jpn.1,Kyoto Sanga,Fagiano Okayama,5,1,0,401877498
+2026-12-19T04:00:00Z,2026,jpn.1,JEF United Ichihara-Chiba,Cerezo Osaka,1,0,0,401877501
+2026-12-19T04:00:00Z,2026,aus.1,Wellington Phoenix,Auckland FC,1,3,0,401892121
