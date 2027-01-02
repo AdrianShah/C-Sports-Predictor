@@ -1,2 +1,37 @@
 date,season,league,home,away,home_score,away_score,neutral,espn_id
 2027-01-01T04:00:00Z,2026,aus.1,Auckland FC,Adelaide United FC,1,2,0,401892109
+2027-01-01T08:00:00Z,2026,aus.1,Western Sydney Wanderers FC,Macarthur FC,3,1,0,401892108
+2027-01-01T12:30:00Z,2026,eng.2,Millwall,Wolverhampton Wanderers,2,0,0,401879660
+2027-01-01T12:50:00Z,2026,ksa.1,Abha,Al Fateh,2,0,0,401900845
+2027-01-01T14:00:00Z,2026,ksa.1,Neom SC,Al Ahli,2,2,0,401900838
+2027-01-01T15:00:00Z,2026,eng.2,Swansea City,Charlton Athletic,3,1,0,401879657
+2027-01-01T15:00:00Z,2026,eng.2,Southampton,Cardiff City,2,1,0,401879658
+2027-01-01T15:00:00Z,2026,eng.2,Norwich City,Lincoln City,3,0,0,401879659
+2027-01-01T15:00:00Z,2026,eng.2,Middlesbrough,Preston North End,7,1,0,401879661
+2027-01-01T15:00:00Z,2026,eng.2,Derby County,Blackburn Rovers,1,1,0,401879662
+2027-01-01T15:00:00Z,2026,eng.2,Bristol City,West Ham United,1,2,0,401879664
+2027-01-01T15:00:00Z,2026,eng.2,Birmingham City,Portsmouth,2,1,0,401879665
+2027-01-01T15:00:00Z,2026,eng.3,Wycombe Wanderers,Leicester City,0,2,0,401880014
+2027-01-01T15:00:00Z,2026,eng.3,Wigan Athletic,Bradford City,1,1,0,401880015
+2027-01-01T15:00:00Z,2026,eng.3,Sheffield Wednesday,Huddersfield Town,1,1,0,401880017
+2027-01-01T15:00:00Z,2026,eng.3,Reading,Milton Keynes Dons,0,1,0,401880018
+2027-01-01T15:00:00Z,2026,eng.3,Leyton Orient,Oxford United,1,0,0,401880020
+2027-01-01T15:00:00Z,2026,eng.3,Bromley,Stevenage,1,2,0,401880022
+2027-01-01T15:00:00Z,2026,eng.3,Blackpool,Doncaster Rovers,2,2,0,401880023
+2027-01-01T15:00:00Z,2026,eng.3,Barnsley,Notts County,1,2,0,401880024
+2027-01-01T15:00:00Z,2026,eng.3,AFC Wimbledon,Peterborough United,0,3,0,401880025
+2027-01-01T15:00:00Z,2026,eng.2,Watford,Queens Park Rangers,0,1,0,401880562
+2027-01-01T15:00:00Z,2026,eng.2,West Bromwich Albion,Stoke City,1,0,0,401880563
+2027-01-01T15:00:00Z,2026,eng.2,Wrexham,Bolton Wanderers,1,2,0,401880564
+2027-01-01T15:00:00Z,2026,eng.4,York City,Salford City,1,2,0,401880665
+2027-01-01T15:00:00Z,2026,eng.4,Walsall,Cheltenham Town,3,2,0,401880666
+2027-01-01T15:00:00Z,2026,eng.4,Rochdale,Chesterfield,0,2,0,401880668
+2027-01-01T15:00:00Z,2026,eng.4,Port Vale,Fleetwood Town,0,1,0,401880669
+2027-01-01T15:00:00Z,2026,eng.4,Newport County,Barnet,2,0,0,401880671
+2027-01-01T15:00:00Z,2026,eng.4,Grimsby Town,Tranmere Rovers,3,2,0,401880672
+2027-01-01T15:00:00Z,2026,eng.4,Crewe Alexandra,Oldham Athletic,1,2,0,401880674
+2027-01-01T15:00:00Z,2026,eng.4,Accrington Stanley,Shrewsbury Town,1,0,0,401880676
+2027-01-01T16:30:00Z,2026,ksa.1,Al Nassr,Al Hilal,0,1,0,401900840
+2027-01-01T17:30:00Z,2026,eng.2,Burnley,Sheffield United,4,2,0,401879663
+2027-01-01T20:00:00Z,2026,eng.1,Leeds United,Everton,3,1,0,401879182
+2027-01-02T04:00:00Z,2026,aus.1,Wellington Phoenix,Newcastle Jets,2,3,0,401892107
